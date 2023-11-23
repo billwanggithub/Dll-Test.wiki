@@ -2,7 +2,7 @@
 
 ***Test on Visual Studio 2019***
 
-*Updated 2023.11.23 by Bill Wang*
+*by Bill Wang*
 
 [**Download source code**](https://github.com/billwanggithub/Dll-Test.git):arrow_left:
 
