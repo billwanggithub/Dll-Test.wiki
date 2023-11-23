@@ -22,9 +22,9 @@
 
 #### **設定Compiler為C**
 
-***Project Property -> C/C++ -> Compile As -> Set compile as C Code(/TC)***
-
-***Project Property -> C/C++ -> Precompiled Header -> Not Using Precompiled Headers***
+>***Project Property -> C/C++ -> Compile As -> Set compile as C Code(/TC)***
+>
+>***Project Property -> C/C++ -> Precompiled Header -> Not Using Precompiled Headers***
 
 ![Set compile as C Code](https://hackmd.io/_uploads/S1FbIF2Vp.png)
 
