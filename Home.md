@@ -23,7 +23,9 @@
 #### **設定Compiler為C**
 
 ***Project Property -> C/C++ -> Compile As -> Set compile as C Code(/TC)***
+
 ***Project Property -> C/C++ -> Precompiled Header -> Not Using Precompiled Headers***
+
 ![Set compile as C Code](https://hackmd.io/_uploads/S1FbIF2Vp.png)
 
 #### **Delete all generated \*c(pp), \*.h**
@@ -37,6 +39,7 @@
 #### **Modify header file for exporeted functions**
 
 在要export出來的function加上 `__declspec( dllexport )`
+
 **Header File**
 
 ```clike=
