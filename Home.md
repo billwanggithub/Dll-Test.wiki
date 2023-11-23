@@ -65,7 +65,7 @@ int func_sub(int a, int b)
 
 ![Configuration Mangaer as Release/X64](https://hackmd.io/_uploads/SJLHrth46.png)
 
-#### **Compile完會看到會產生Dll檔**
+#### **Compile完會看到產生的Dll檔**
 
 ![C](https://hackmd.io/_uploads/rkIVw924p.png)
 
