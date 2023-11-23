@@ -49,7 +49,7 @@ DllExport int  func_sub(int a, int b);
 :warning: ***Must include the header file***
 
 ```clike=
-#include "myfunction.h" //  Must to include header
+#include "myfunction.h" //  Must include header
 int func_add(int a, int b)
 {
     return a + b;
