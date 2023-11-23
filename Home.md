@@ -38,13 +38,24 @@
 
 #### **Modify header file for exporeted functions**
 
-在要export出來的function加上 `__declspec( dllexport )`
+在要export出來的`variable/function`加上 `__declspec( dllexport )`
 
 **Header File**
 
 ```clike=
 #define DllExport   __declspec( dllexport )
-DllExport int  func_add(int a, int b);
+struct MyData
+{
+/* Put data here. */
+char* name;
+unsigned age;
+};
+
+// export struct
+DllExport struct MyData myData; 
+
+//export function
+DllExport int  func_add(int a, int b); 
 DllExport int  func_sub(int a, int b);
 ```
 
@@ -75,11 +86,12 @@ int func_sub(int a, int b)
 
 ![Compile Output](https://hackmd.io/_uploads/HyjwDqh4a.png)
 
-#### **Use Dll Export Viewer to Verify if Dll was exported**
+#### **Use Dll Export Viewer to Verify if variables/function was exported**
 
 [**Dll Export Viewer**](https://github.com/billwanggithub/Dll-Test/tree/d97c3520e7f774f5406561c0c952480fe7ec2422/Tool):arrow_left:
 
-![image](https://hackmd.io/_uploads/SJ7S89h4T.png)
+![dll viewer](https://hackmd.io/_uploads/ByXs82hVp.png)
+
 
 ### Use Dll in APP
 
