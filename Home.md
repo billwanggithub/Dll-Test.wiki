@@ -152,7 +152,7 @@ int result = func_simple_struct(ref data);
 
 ![Run App](https://hackmd.io/_uploads/HyzfRqh4a.png)
 
-## References
+### References
 
 - [Export C functions for use in C or C++ language executables](https://learn.microsoft.com/en-us/cpp/build/exporting-c-functions-for-use-in-c-or-cpp-language-executables?view=msvc-170)
 - [Walkthrough: Create and use your own Dynamic Link Library (C++)](https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-dynamic-link-library-cpp)
