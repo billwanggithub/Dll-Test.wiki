@@ -307,4 +307,4 @@ StructWithPointer dataWithPointer2 = Marshal.PtrToStructure<StructWithPointer>(r
 - [C# Marshal.PtrToStructure方法代码示例](https://vimsky.com/examples/detail/csharp-method-system.runtime.interopservices.marshal.ptrtostructure.html)
 - [Reading a complex struct from C++ DLL to C# project](https://www.codeproject.com/Questions/1352299/Reading-a-complex-struct-from-Cplusplus-DLL-to-Csh)
 - [How do I use DLLImport with structs as parameters in C#?](https://stackoverflow.com/questions/674718/how-do-i-use-dllimport-with-structs-as-parameters-in-c)
-- [link](https://cboard.cprogramming.com/cplusplus-programming/120249-dllexport-structure.html)
+- [dllexport of a structure](https://cboard.cprogramming.com/cplusplus-programming/120249-dllexport-structure.html)
