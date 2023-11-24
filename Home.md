@@ -163,7 +163,7 @@ int result = func_simple_struct(ref data);
 - [Win32 API: DLL - 2020
 ](http://www.bogotobogo.com/Win32API/Win32API_DLL.php)
 
-## struct pointer
+## Using struct pointer
 
 ***C Code***
 Header File
@@ -219,7 +219,7 @@ SimpleStruct data = new SimpleStruct
 int result = func_simple_struct(ref data);
 ```
 
-## struct(pointer inside) pointer
+## Using struct(pointer inside) pointer
 
 ***C Code***
 Header file
