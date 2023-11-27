@@ -253,13 +253,12 @@ int result = func_simple_struct(ref data);
 | pointer                                                                            | ref                                                                               |     |     |     |
 | StructWithPointer* func_struct_pointer(StructWithPointer* data1, char* lastName) | IntPtr   func\_struct\_pointer(ref   StructWithPointer data1,   string lastName); |     |     |     |
 
-:::info
-C Sharp
-- 取得pointer
-`IntPtr resultPtr =   func_struct_pointer(ref dataWithPointer1,   "Wang");`
-- pointer對應到`struct`
-`StructWithPointer dataWithPointer2 = Marshal.PtrToStructure<StructWithPointer>(resultPtr);`
-:::
+>C Sharp
+>
+>- 取得pointer
+>`IntPtr resultPtr =   func_struct_pointer(ref dataWithPointer1,   "Wang");`
+>- pointer對應到`struct`
+>`StructWithPointer dataWithPointer2 = Marshal.PtrToStructure<StructWithPointer>(resultPtr);`
 
 <details>
 
