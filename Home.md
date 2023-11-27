@@ -22,9 +22,10 @@
 
 *by Bill Wang*
 
-:::spoiler
+***Table of Content***
+<details>
 [TOC]
-:::
+</details>
 
 [**Download source code**](https://github.com/billwanggithub/Dll-Test.git):arrow_left:
 
@@ -35,7 +36,6 @@
 [**Download example**](https://github.com/billwanggithub/Dll-Test/tree/d97c3520e7f774f5406561c0c952480fe7ec2422/C%20Code%20to%20Dll):arrow_left:
 
 <details>
-
 #### **Install C++ DeskTop Workload**
 
 ![image](https://hackmd.io/_uploads/BJO4Cuh46.png)
@@ -130,7 +130,7 @@ int func_simple_struct(SimpleStruct *myData)
 
 [**Download example**](https://github.com/billwanggithub/Dll-Test/tree/d97c3520e7f774f5406561c0c952480fe7ec2422/Dll%20Client%20Test):arrow_left:
 
-:::spoiler
+<details>
 #### Creat Winform Project. Add the Dll you want to your project and Set ***Copy Always***
 
 ![image](https://hackmd.io/_uploads/BJkb69hEp.png)
@@ -178,7 +178,7 @@ int result = func_simple_struct(ref data);
 #### Compile as X64 & Run
 
 ![Run App](https://hackmd.io/_uploads/HyzfRqh4a.png)
-:::
+</detail>
 
 ### References
 
