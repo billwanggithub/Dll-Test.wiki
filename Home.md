@@ -4,14 +4,19 @@
 
 *by Bill Wang*
 
+:::spoiler
+[TOC]
+:::
+
 [**Download source code**](https://github.com/billwanggithub/Dll-Test.git):arrow_left:
 
 ## Instructions
 
-### Create Dll From C Code
+### Export C Code to Dll
 
 [**Download example**](https://github.com/billwanggithub/Dll-Test/tree/d97c3520e7f774f5406561c0c952480fe7ec2422/C%20Code%20to%20Dll):arrow_left:
 
+:::spoiler
 #### **Install C++ DeskTop Workload**
 
 ![image](https://hackmd.io/_uploads/BJO4Cuh46.png)
@@ -99,11 +104,13 @@ int func_simple_struct(SimpleStruct *myData)
 [**Dll Export Viewer**](https://github.com/billwanggithub/Dll-Test/tree/d97c3520e7f774f5406561c0c952480fe7ec2422/Tool):arrow_left:
 
 ![verify dll](https://hackmd.io/_uploads/HJfip3hVp.png)
+:::
 
-### Use Dll in APP
+### Import C Code Dll in C Sharp
 
 [**Download example**](https://github.com/billwanggithub/Dll-Test/tree/d97c3520e7f774f5406561c0c952480fe7ec2422/Dll%20Client%20Test):arrow_left:
 
+:::spoiler
 #### Creat Winform Project. Add the Dll you want to your project and Set ***Copy Always***
 
 ![image](https://hackmd.io/_uploads/BJkb69hEp.png)
@@ -151,6 +158,7 @@ int result = func_simple_struct(ref data);
 #### Compile as X64 & Run
 
 ![Run App](https://hackmd.io/_uploads/HyzfRqh4a.png)
+:::
 
 ### References
 
@@ -164,6 +172,10 @@ int result = func_simple_struct(ref data);
 ](http://www.bogotobogo.com/Win32API/Win32API_DLL.php)
 
 ## Using struct pointer
+
+| C                    | C#                      |
+| -------------------- | ----------------------- |
+| SimpleStruct *myData | ref SimpleStruct myData |
 
 ***C Code***
 Header File
@@ -220,6 +232,26 @@ int result = func_simple_struct(ref data);
 ```
 
 ## Using struct(pointer inside) pointer
+
+*Struct*
+| C | C#  |
+|-|-|
+| char *name; | \[MarshalAs(UnmanagedType.LPStr)\]   public   string name;  |
+
+*Function*
+| C/C++                                                                              | C#                                                                                |     |     |     |
+| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --- | --- | --- |
+| pointer                                                                            | ref                                                                               |     |     |     |
+| StructWithPointer* func_struct_pointer(StructWithPointer* data1, char* lastName) | IntPtr   func\_struct\_pointer(ref   StructWithPointer data1,   string lastName); |     |     |     |
+
+:::info
+C#
+- 取得pointer
+`IntPtr resultPtr =   func_struct_pointer(ref dataWithPointer1,   "Wang");`
+- pointer對應到`struct`
+`StructWithPointer dataWithPointer2 = Marshal.PtrToStructure<StructWithPointer>(resultPtr);`
+
+:::
 
 ***C Code***
 Header file
